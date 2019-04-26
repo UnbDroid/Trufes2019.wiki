@@ -4,7 +4,7 @@
 * [Políticas do Repositório]()
 * [Licensa](https://github.com/UnbDroid/Trufes2019/blob/master/LICENSE)
 * [Copyleft]()
-* [Atas da Reunião]()
+* [Atas da Reunião](https://drive.google.com/drive/u/1/folders/1W-RBPyCDckbJ0OPkwXpSzXvmi4dX_CAh)
 
 ### Gerência de Projeto
 
