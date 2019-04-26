@@ -2,7 +2,7 @@
 
 * [Visão Geral]()
 * [Políticas do Repositório]()
-* [Licensa]()
+* [Licensa](https://github.com/UnbDroid/Trufes2019/blob/master/LICENSE)
 * [Copyleft]()
 * [Atas da Reunião]()
 
@@ -21,4 +21,3 @@
 * Planejamento
 * Resultado
 * Métricas
-
