@@ -1,7 +1,7 @@
 ### Sobre
 
 * [Visão Geral]()
-* [Políticas do Repositório]()
+* [Políticas do Repositório](https://github.com/UnbDroid/Trufes2019/wiki/Politicas-do-Repositório)
 * [Licensa](https://github.com/UnbDroid/Trufes2019/blob/master/LICENSE)
 * [Copyleft]()
 * [Atas da Reunião](https://drive.google.com/drive/u/1/folders/1W-RBPyCDckbJ0OPkwXpSzXvmi4dX_CAh)
