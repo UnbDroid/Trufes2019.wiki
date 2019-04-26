@@ -5,6 +5,7 @@
 * [Licensa](https://github.com/UnbDroid/Trufes2019/blob/master/LICENSE)
 * [Copyleft](https://github.com/UnbDroid/Trufes2019/wiki/Copyleft)
 * [Atas da Reunião](https://drive.google.com/drive/u/1/folders/1W-RBPyCDckbJ0OPkwXpSzXvmi4dX_CAh)
+* [Trello](https://trello.com/b/hgIym4aM)
 
 ### Gerência de Projeto
 
