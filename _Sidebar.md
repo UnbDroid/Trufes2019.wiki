@@ -15,6 +15,9 @@
 * [Especificação de Casos de Teste]()
 * [Especificação de Riscos]()
 
+###Documentação BeagleBone Blue
+ *[Encoder]()
+
 ### Release 1
 
 #### Sprint 0
