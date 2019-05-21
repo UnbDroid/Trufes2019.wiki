@@ -16,7 +16,7 @@
 * [Especificação de Riscos]()
 
 ### BeagleBone Blue
- * [Documentação]()
+ * [Documentação](https://github.com/UnbDroid/Trufes2019/wiki/Documenta%C3%A7%C3%A3o)
 
 ### Release 1
 
