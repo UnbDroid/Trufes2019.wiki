@@ -16,7 +16,7 @@
 * [Especificação de Riscos]()
 
 ### BeagleBone Blue
- * [Encoder]()
+ * [Documentação]()
 
 ### Release 1
 
