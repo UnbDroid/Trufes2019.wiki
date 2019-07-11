@@ -15,6 +15,21 @@
 * [Especificação de Casos de Teste]()
 * [Especificação de Riscos]()
 
+### Documentação
+
+#### BeagleBone Blue
+
+* [Conexão]()
+* [Wi-Fi]()
+* [Gravando Distro]()
+* [Segurança]()
+* [Conexão]()
+* [Pinagem]()
+* [BoneScript & IRC]()
+* [Socket.io]()
+* [Documentação](https://github.com/UnbDroid/Trufes2019/wiki/Documenta%C3%A7%C3%A3o)
+
+
 ### BeagleBone Blue
  * [Documentação](https://github.com/UnbDroid/Trufes2019/wiki/Documenta%C3%A7%C3%A3o)
 
