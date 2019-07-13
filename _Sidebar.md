@@ -22,7 +22,7 @@
 * [Conexão]()
 * [Wi-Fi]()
 * [Gravando Distro]()
-* [Segurança]()
+* [Segurança](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Seguraça)
 * [Conexão]()
 * [Pinagem]()
 * [UART]()
