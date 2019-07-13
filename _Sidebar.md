@@ -21,11 +21,10 @@
 
 * [Gravando Distro]()
 * [Wi-Fi](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Wi-Fi)
-* [Conexão]()
 * [Segurança](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Seguraça)
 * [Conexão](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Conexão)
 * [Pinagem]()
-* [UART]()
+* [UART](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-UART)
 * [BoneScript & IRC]()
 * [Socket.io]()
 * [Documentação](https://github.com/UnbDroid/Trufes2019/wiki/Documenta%C3%A7%C3%A3o)
