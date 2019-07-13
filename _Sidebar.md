@@ -23,7 +23,7 @@
 * [Wi-Fi](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Wi-Fi)
 * [Segurança](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Seguraça)
 * [Conexão](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Conexão)
-* [Pinagem]()
+* [Pinagem](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Pinagem)
 * [UART](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-UART)
 * [BoneScript & IRC]()
 * [Socket.io]()
