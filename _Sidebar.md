@@ -25,6 +25,7 @@
 * [Segurança]()
 * [Conexão]()
 * [Pinagem]()
+* [UART]()
 * [BoneScript & IRC]()
 * [Socket.io]()
 * [Documentação](https://github.com/UnbDroid/Trufes2019/wiki/Documenta%C3%A7%C3%A3o)
