@@ -2,19 +2,14 @@
 
 * [Visão Geral](https://github.com/UnbDroid/Trufes2019/wiki/Vis%C3%A3o-Geral)
 * [Políticas do Repositório](https://github.com/UnbDroid/Trufes2019/wiki/Politicas-do-Repositório)
+* [Relatório de Custos]()
 * [Licensa](https://github.com/UnbDroid/Trufes2019/blob/master/LICENSE)
 * [Copyleft](https://github.com/UnbDroid/Trufes2019/wiki/Copyleft)
 * [Trello](https://trello.com/b/hgIym4aM)
 
-### Gerência de Projeto
-
-* [Termo de Abertura]()
-* [Relatório de Custos]()
-* [Especificação de Casos de Uso]()
-* [Especificação de Casos de Teste]()
-* [Especificação de Riscos]()
-
 ### Documentação
+
+
 
 #### BeagleBone Blue
 
