@@ -26,7 +26,7 @@
 * [Pinagem](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Pinagem)
 * [UART](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-UART)
 * [BoneScript & IRC](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-BoneScript-&-IRC)
-* [Socket.io]()
+* [Socket.io](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Socket.io)
 * [Documentação](https://github.com/UnbDroid/Trufes2019/wiki/Documenta%C3%A7%C3%A3o)
 
 
