@@ -19,7 +19,7 @@
 
 #### BeagleBone Blue
 
-* [Gravando Distro]()
+* [Gravando Distro](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Gravando-Distro)
 * [Wi-Fi](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Wi-Fi)
 * [Segurança](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Seguraça)
 * [Conexão](https://github.com/UnbDroid/Trufes2019/wiki/%5BDoc-BBBlue%5D-Conexão)
