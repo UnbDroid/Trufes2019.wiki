@@ -16,7 +16,7 @@ Em suma, o desafio funcionará da seguinte maneira: o robô deve levar os cestos
 Segue o link do [edital](https://docs.google.com/document/d/1dFSmRurKU4iXE2VPSsmBPEbLGJhRLIVSzbUR6Lt9Nu8/edit?fbclid=IwAR0P43vdVWCpyQwP-yToo38YdT60LgGAy8wxV9mVvdU7GfIYfIyQ5C72CUA#heading=h.ihdb8foe63z8).
 
 
-# Sobre o time Renatinho
+# Sobre o Time Millenials
 
 Nossa grupo é composto por cinco membros da equipe DROID (Divisão de Robótica Inteligente e Diversão) da Universidade de Brasília.
 
