@@ -1,7 +1,7 @@
 ### Sobre
 
 * [Visão Geral](https://github.com/UnbDroid/Trufes2019/wiki/Vis%C3%A3o-Geral)
-* [Políticas do Repositório](https://github.com/UnbDroid/Trufes2019/wiki/Politicas-do-Repositório)
+* [Políticas do Repositório](https://github.com/UnbDroid/Trufes2019/wiki/%5BSobre%5D-Politicas-do-Repositório)
 * [Relatório de Custos]()
 * [Licensa](https://github.com/UnbDroid/Trufes2019/blob/master/LICENSE)
 * [Copyleft](https://github.com/UnbDroid/Trufes2019/wiki/%5BSobre%5D-Copyleft)
