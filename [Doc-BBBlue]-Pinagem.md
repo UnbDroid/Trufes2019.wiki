@@ -1,3 +1,15 @@
+Encoder
+
+Na figura acima, os encoders estão identificados como "4 Quadrature encoder inputs", e ao lado de cada encoder tem o número referente àquela entrada. No caso do BeagleBone Blue, são 4 encoders, cada um com 4 entradas. Seguindo a imagem, da esquerda para a direita temos: Sinal B, Sinal A, Alimentação e Ground.
+
+Motores
+
+O BeagleBone Blue suporta quatro motores, que podem ser conectados nas entradas "DC Motors" que são drivers de motores e estão na parte inferior direito da imagem. Os motores também estão enumerados de 1 a 4.
+
+Pinos
+
+Todos os pinos podem ser vistos na imagem, com o que cada um significa. Vale ressaltar que para a utilização de um desses pinos, é necessário alimentar o "trilho" que ele pertence.
+
 `show-pins`
 
 `show-pins | grep UT`
