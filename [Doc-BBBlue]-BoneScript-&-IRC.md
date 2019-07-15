@@ -57,5 +57,3 @@ Caso a ação seja leitura, valor é o encoder no qual será lido o valor do enc
 Vale ressaltar que quando só é passado 1 argumento pra função, por padrão esse argumento será o numero do encoder e a ação escolhida é a leitura.
 
 
-[BBB_pinos]:https://www.renaissancerobotics.com/assets/images/BluePins.jpg
-
