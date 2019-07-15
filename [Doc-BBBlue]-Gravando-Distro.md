@@ -32,6 +32,10 @@ Insira o cartão SD na sua placa (**DESLIGADA**), mantenha pressionado o botão 
 
 Mantenha pressionado até os LEDs GR0123 começarem a piscar azul em formato de onda, após isso a distro estará sendo gravada no flash eMMC e poderá demorar um tempo de até 20 minutos. Não deslige seu BeagleBone. A gravação terminará quando o formato de onda das LEDS acabar e o seu BeagleBone iniciar de forma normal. A partir desse momento, desligue seu dispositivo e retire o cartão SD. 
 
+## Testando a Distro e o BBBlue
+
+Após instalação, o BeagleBone terá uma série de scripts de teste. Você pode visualizar esses comandos escrevendo `rc_` e clicando _tab_ para aparecer as opções. Execute o `rc_test_drivers`, todos devem passar.
+
 ## Referências 
 
 * [BeagleBone Org](http://192.168.7.2/bone101/Support/BoneScript/updates/)
