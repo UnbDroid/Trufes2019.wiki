@@ -4,6 +4,8 @@
 
 `config-pin`
 
+https://github.com/beagleboard/beaglebone-blue/blob/master/BeagleBone_Blue_Pin_Table.csv
+
 ```
 UT5.4                             48 fast    down 4 uart 5 txd       serial@481aa000 (pinmux_uart5_pins)
 UT5.3                             49 fast rx  up  4 uart 5 rxd       serial@481aa000 (pinmux_uart5_pins)
