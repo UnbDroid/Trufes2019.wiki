@@ -1,6 +1,8 @@
 # Integração BeagleBone Blue com Javascript
 
-Para a TRUFES, a biblioteca utilizada foi a roboticscape. Existe a biblioteca bonescript, que contém funções que utiliza a biblioteca roboticscape, porém não conseguimos utilizar as funções de encoder presentes nela, então optamos por usar essa biblioteca "mais simples".
+Para a competição da TRUFES a linguagem de programação escolhida foi o JavaScript, devido a sua versatilidade e curva de aprendizado. Para suportar funções do BeagleBone, utiliza-se duas bliblotecas. BoneScript e RoboticsCape.
+
+A biblioteca RoboticsCape será usada para controle de motores e seus respectivos encoders, já a BoneScript será utilizada para GPIO e outras abordagens.
 
 Para baixar essa biblioteca é necessário instalar o npm primeiro, e isso pode ser feito digitando:
 
@@ -14,6 +16,9 @@ sudo npm install --global roboticscape
 ```
 
 # Funções da biblioteca roboticscape
+
+
+
 
 ```
 rc.initialize()
